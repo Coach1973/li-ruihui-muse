@@ -1,0 +1,112 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/IMG-001.webp",
+    "section": "開場主視覺",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Wide sunrise photograph of a lush castor bean field in southern Taiwan, rows of tall green castor plants with broad palmate leaves and spiky seed pods in the foreground, golden morning light, solar panels on low stands in the far distance, soft mist, warm and hopeful, no people, no text.",
+    "caption": "晨光下的蓖麻田，遠方有光電板，整頁的第一眼。",
+    "alt": "晨光下的蓖麻田，遠方有太陽能板"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/IMG-002.webp",
+    "section": "重點數字背景",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Extreme macro photograph of fresh green castor leaves after rain, round water droplets rolling on the leaf surface, sunlight sparkling through the droplets, deep green background, crisp and clean, no people, no text.",
+    "caption": "雨後蓖麻葉上的水珠，配重點數字區的深綠底。",
+    "alt": "雨後蓖麻葉上的水珠"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/IMG-003.webp",
+    "section": "學經歷上方照片",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Aerial photograph of patchwork farmland near the Tainan coast at golden hour, green crop fields, a small village, a winding irrigation channel reflecting sunlight, solar panel rooftops among farmhouses, peaceful and prosperous, no people, no text.",
+    "caption": "台南安平近郊農田空拍，襯學經歷時間線。",
+    "alt": "台南沿海農田空拍，河道、村落與太陽能屋頂"
+  },
+  {
+    "id": "IMG-004",
+    "file": "images/IMG-004.webp",
+    "section": "專長大格（亮點主圖）",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Close-up macro photograph of a yellow-spotted predatory stink bug, Eocanthecona furcellata, standing on a large green leaf and feeding on a small green caterpillar, a second nymph bug nearby on the same leaf, soft daylight, shallow depth of field, soil and a young seedling visible at the lower edge of the frame, no people, no text.",
+    "caption": "黃斑粗喙椿象在葉片上捕食毛蟲的特寫，亮點只落在葉、蟲、土上，絕不壓人臉。",
+    "alt": "黃斑粗喙椿象成蟲在葉片上捕食綠色毛蟲，旁邊有一隻若蟲，下方有幼苗"
+  },
+  {
+    "id": "IMG-005",
+    "file": "images/IMG-005.webp",
+    "section": "專長卡：品牌行銷展售",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Photograph of a cheerful farmers market stall in Taiwan, wooden crates full of castor seeds in burlap sacks, bottles of golden castor oil, baskets of fresh vegetables and friendly local produce, hands of a vendor arranging the goods seen from behind the stall, no faces visible, warm sunlight, no text.",
+    "caption": "市集攤位上的蓖麻籽與在地好物，只拍手、不拍臉。",
+    "alt": "市集攤位上麻布袋裝的蓖麻籽、金黃蓖麻油與新鮮蔬菜"
+  },
+  {
+    "id": "IMG-006",
+    "file": "images/IMG-006.webp",
+    "section": "專長卡：生物防治量產",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Photograph inside a bright insect rearing room, rows of clear ventilated trays with green leaves and small predatory stink bugs, a gloved hand gently lifting one tray lid, clean laboratory shelves in soft focus behind, natural daylight, no faces visible, no text.",
+    "caption": "天敵昆蟲量產的飼養室，只拍戴手套的手。",
+    "alt": "天敵昆蟲飼養室裡一排透明飼養盒，戴藍手套的手掀開盒蓋"
+  },
+  {
+    "id": "IMG-007",
+    "file": "images/IMG-007.webp",
+    "section": "專長卡：地方創生",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Photograph of a rural Taiwanese village lane at dusk, farmers seen from behind walking home along a field path carrying baskets, warm lights glowing from farmhouses, castor plants lining the path, golden evening sky, peaceful community feeling, no faces visible, no text.",
+    "caption": "黃昏鄉間小路、農民背影，地方創生的溫度。",
+    "alt": "黃昏鄉間小路，農民背著竹簍走在蓖麻田邊，農舍燈光亮起"
+  },
+  {
+    "id": "IMG-008",
+    "file": "images/IMG-008.webp",
+    "section": "專長卡：AI 數位應用",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Photograph of hands holding a tablet in a green crop field, the screen showing a simple field map and crop growth chart without readable words, a drone flying low over the rows in the background, bright daylight, modern farming, no faces visible, no text.",
+    "caption": "田裡用平板看田區圖、無人機巡田，畫面不帶可讀文字。",
+    "alt": "雙手在田裡拿著平板看田區圖，無人機在田間低飛"
+  },
+  {
+    "id": "IMG-009",
+    "file": "images/IMG-009.webp",
+    "section": "生活事蹟上方照片",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Photograph of three farmers seen from behind walking between tall castor rows at sunrise, one carrying a basket of seed pods, long soft shadows on the soil path, golden light through the leaves, hopeful and quiet, no faces visible, no text.",
+    "caption": "日出時走在蓖麻田壟間的農民背影。",
+    "alt": "日出時三位農民背對鏡頭走在蓖麻田壟間，提著裝滿蓖麻果的竹籃"
+  },
+  {
+    "id": "IMG-010",
+    "file": "images/IMG-010.webp",
+    "section": "聯絡區視覺",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Photograph of a golden hour castor field on the Tainan coast, ripe spiky seed pods glowing in warm sunset light, solar panels and a distant wind turbine on the horizon, calm sea breeze feeling, no people, no text.",
+    "caption": "黃昏蓖麻田與光電、風機，聯絡區的收尾圖。",
+    "alt": "黃昏蓖麻田、光電板與風機"
+  }
+]
